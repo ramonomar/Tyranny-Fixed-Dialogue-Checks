@@ -6,8 +6,6 @@ Fixed Dialogue Checks keeps dialogue skill requirements in **Tyranny** from risi
 
 You can continue your current campaign. The plugin applies to future dialogue checks and leaves earlier choices and rewards intact.
 
-If you're upgrading from 1.0.0, keep your existing configuration. Version 1.1.0 restores the game's original XP scaling for dialogue checks.
-
 ## Requirements
 
 | Component | Tested version |
