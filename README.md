@@ -26,11 +26,18 @@ Even editions with the same version number can have different game code. BepInEx
 
 ## Installation
 
+> [!IMPORTANT]
+> **Tyranny won't start with `Type = Application`.**
+>
+> Look for `BepInEx\config\BepInEx.cfg` in the game folder. If the file is missing, try launching Tyranny once with BepInEx installed to generate it.
+>
+> With Tyranny closed, open the file. Under `[Preloader.Entrypoint]`, change `Type = Application` to `Type = MonoBehaviour` and save the file.
+
 1. Download [`FixedDialogueChecks-1.1.0.zip`](https://github.com/ramonomar/Tyranny-Fixed-Dialogue-Checks/releases/download/v1.1.0/FixedDialogueChecks-1.1.0.zip) and extract it into the game folder. Replace the old DLL if prompted.
 2. Check that the DLL is at `BepInEx\plugins\FixedDialogueChecks\FixedDialogueChecks.dll`. Keep only one copy of this DLL under `BepInEx\plugins`.
 3. Launch Tyranny and [verify the installation](#verify-the-installation).
 
-The ZIP contains only the plugin DLL in its installation folder. Leave the game assemblies and BepInEx core files in place. The default settings work without any [configuration](#configuration) changes.
+The ZIP contains only the plugin DLL in its installation folder. Leave the game assemblies and BepInEx core files in place. You can leave the [plugin settings](#configuration) at their defaults.
 
 ### Verify the installation
 
@@ -46,7 +53,7 @@ If the log has no entries for the plugin, check that BepInEx loaded and that the
 
 ## Configuration
 
-After the first launch, close Tyranny and open `BepInEx\config\tyranny.fixeddialoguechecks.cfg`. Changes take effect the next time you start the game.
+After the first successful launch with the plugin installed, close Tyranny and open `BepInEx\config\tyranny.fixeddialoguechecks.cfg`. Changes take effect the next time you start the game.
 
 ```ini
 [General]
